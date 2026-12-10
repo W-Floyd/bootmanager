@@ -1,7 +1,7 @@
 github.com/Netflix/go-expect v0.0.0-20220104043353-73e0943537d2 h1:+vx7roKuyA63nhn5WAunQHLTznkw5W8b1Xc0dNjp83s=
 github.com/Netflix/go-expect v0.0.0-20220104043353-73e0943537d2/go.mod h1:HBCaDeC1lPdgDeDbhX8XFpy1jqjK0IBG8W5K+xYqA0w=
-github.com/W-Floyd/go-micomd v0.0.0-20261209062623-0780999bcaba h1:Lr9qfG3fsuf6SoBiuHP3apdgTOu/mHFiXc6HGXFGLFs=
-github.com/W-Floyd/go-micomd v0.0.0-20261209062623-0780999bcaba/go.mod h1:dPrX6hXYJolWl26GO7I8IuEBxMFw++NQwifCnoMuEPE=
+github.com/W-Floyd/go-micomd v0.0.0-20261210221611-89f17cd18b75 h1:ap5ODJcovht7fn4E6a0VTJtRGwY+HiJGDrQ8tesNQX4=
+github.com/W-Floyd/go-micomd v0.0.0-20261210221611-89f17cd18b75/go.mod h1:dPrX6hXYJolWl26GO7I8IuEBxMFw++NQwifCnoMuEPE=
 github.com/W-Floyd/go-msm-firmware-loader v0.0.0-20261017223257-4833f0db9cc0 h1:pMSjltNGw+Ogo3haxm2SybMjwKzaH3AfYVVsiFNuJ+A=
 github.com/W-Floyd/go-msm-firmware-loader v0.0.0-20261017223257-4833f0db9cc0/go.mod h1:96Kl1QLnNzG4utdtkQvmzKU3b+T3WYfQ58s+eVKtVJE=
 github.com/W-Floyd/go-qbootctl v0.0.0-20261005215935-28f11d7f207e h1:6U91j46yok3n5xa+gIkJgEG3a9qV5s/5tQ9jrCNU9to=
